@@ -1,0 +1,717 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1A1B2C3D4E5F6789 /* PCOS_CycleApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A1B2C3D4E5F6789 /* PCOS_CycleApp.swift */; };
+		1A1B2C3D4E5F678A /* LaunchScreenView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A1B2C3D4E5F678A /* LaunchScreenView.swift */; };
+		1A1B2C3D4E5F678B /* PersistenceController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A1B2C3D4E5F678B /* PersistenceController.swift */; };
+		1A1B2C3D4E5F678C /* PDFGenerator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A1B2C3D4E5F678C /* PDFGenerator.swift */; };
+		1A1B2C3D4E5F678D /* ThemeManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A1B2C3D4E5F678D /* ThemeManager.swift */; };
+		1A1B2C3D4E5F678E /* Color+Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A1B2C3D4E5F678E /* Color+Theme.swift */; };
+		1A1B2C3D4E5F678F /* Date+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A1B2C3D4E5F678F /* Date+Extensions.swift */; };
+		1A1B2C3D4E5F6790 /* View+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A1B2C3D4E5F6790 /* View+Extensions.swift */; };
+		1A1B2C3D4E5F6791 /* ToastManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A1B2C3D4E5F6791 /* ToastManager.swift */; };
+		1A1B2C3D4E5F6792 /* NotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A1B2C3D4E5F6792 /* NotificationService.swift */; };
+		1A1B2C3D4E5F6793 /* DataExporter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A1B2C3D4E5F6793 /* DataExporter.swift */; };
+		1A1B2C3D4E5F6794 /* PatientInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A1B2C3D4E5F6794 /* PatientInfo.swift */; };
+		1A1B2C3D4E5F6795 /* Symptom+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A1B2C3D4E5F6795 /* Symptom+Extensions.swift */; };
+		1A1B2C3D4E5F6796 /* CycleViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A1B2C3D4E5F6796 /* CycleViewModel.swift */; };
+		1A1B2C3D4E5F6797 /* CycleCalculator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A1B2C3D4E5F6797 /* CycleCalculator.swift */; };
+		1A1B2C3D4E5F6798 /* CyclePrediction.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A1B2C3D4E5F6798 /* CyclePrediction.swift */; };
+		1A1B2C3D4E5F6799 /* SymptomViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A1B2C3D4E5F6799 /* SymptomViewModel.swift */; };
+		1A1B2C3D4E5F679A /* LHTestViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A1B2C3D4E5F679A /* LHTestViewModel.swift */; };
+		1A1B2C3D4E5F679B /* AnalyticsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A1B2C3D4E5F679B /* AnalyticsViewModel.swift */; };
+		1A1B2C3D4E5F679C /* CycleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A1B2C3D4E5F679C /* CycleView.swift */; };
+		1A1B2C3D4E5F679D /* SymptomView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A1B2C3D4E5F679D /* SymptomView.swift */; };
+		1A1B2C3D4E5F679E /* LHTestView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A1B2C3D4E5F679E /* LHTestView.swift */; };
+		1A1B2C3D4E5F679F /* ReportsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A1B2C3D4E5F679F /* ReportsView.swift */; };
+		1A1B2C3D4E5F67A0 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A1B2C3D4E5F67A0 /* SettingsView.swift */; };
+		1A1B2C3D4E5F67A0A /* ContactSupportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A1B2C3D4E5F67A0A /* ContactSupportView.swift */; };
+		1A1B2C3D4E5F67A1 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A1B2C3D4E5F67A1 /* MainTabView.swift */; };
+		1A1B2C3D4E5F67A2 /* SharedComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A1B2C3D4E5F67A2 /* SharedComponents.swift */; };
+		1A1B2C3D4E5F67A3 /* CalendarGridView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A1B2C3D4E5F67A3 /* CalendarGridView.swift */; };
+		1A1B2C3D4E5F67A4 /* CycleEntryCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A1B2C3D4E5F67A4 /* CycleEntryCard.swift */; };
+		1A1B2C3D4E5F67A5 /* LogPeriodSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A1B2C3D4E5F67A5 /* LogPeriodSheet.swift */; };
+		1A1B2C3D4E5F67A6 /* PredictionBanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A1B2C3D4E5F67A6 /* PredictionBanner.swift */; };
+		1A1B2C3D4E5F67A7 /* QuickLogFAB.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A1B2C3D4E5F67A7 /* QuickLogFAB.swift */; };
+		1A1B2C3D4E5F67A8 /* CyclePhaseInfoCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A1B2C3D4E5F67A8 /* CyclePhaseInfoCard.swift */; };
+		1A1B2C3D4E5F67A9 /* SymptomGrid.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A1B2C3D4E5F67A9 /* SymptomGrid.swift */; };
+		1A1B2C3D4E5F67AA /* SymptomEntryCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A1B2C3D4E5F67AA /* SymptomEntryCard.swift */; };
+		1A1B2C3D4E5F67AB /* LHTestCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A1B2C3D4E5F67AB /* LHTestCard.swift */; };
+		1A1B2C3D4E5F67AC /* LogLHTestSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A1B2C3D4E5F67AC /* LogLHTestSheet.swift */; };
+		1A1B2C3D4E5F67AD /* PhotoPickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A1B2C3D4E5F67AD /* PhotoPickerView.swift */; };
+		1A1B2C3D4E5F67AE /* ReportSummaryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A1B2C3D4E5F67AE /* ReportSummaryView.swift */; };
+		1A1B2C3D4E5F67AF /* ChartContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A1B2C3D4E5F67AF /* ChartContainer.swift */; };
+		1A1B2C3D4E5F67B0 /* CycleLengthChart.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A1B2C3D4E5F67B0 /* CycleLengthChart.swift */; };
+		1A1B2C3D4E5F67B1 /* SymptomFrequencyChart.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A1B2C3D4E5F67B1 /* SymptomFrequencyChart.swift */; };
+		1A1B2C3D4E5F67B2 /* LHTestTrendChart.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A1B2C3D4E5F67B2 /* LHTestTrendChart.swift */; };
+		1A1B2C3D4E5F67B3 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A1B2C3D4E5F67B3 /* OnboardingView.swift */; };
+		1A1B2C3D4E5F67B4 /* ToastOverlayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A1B2C3D4E5F67B4 /* ToastOverlayView.swift */; };
+		1A1B2C3D4E5F67B5 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 3A1B2C3D4E5F6789 /* Assets.xcassets */; };
+		1A1B2C3D4E5F67B6 /* PCOS_Cycle.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = 3A1B2C3D4E5F678A /* PCOS_Cycle.xcdatamodeld */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		2A1B2C3D4E5F6789 /* PCOS_CycleApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PCOS_CycleApp.swift; sourceTree = "<group>"; };
+		2A1B2C3D4E5F678A /* LaunchScreenView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchScreenView.swift; sourceTree = "<group>"; };
+		2A1B2C3D4E5F678B /* PersistenceController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersistenceController.swift; sourceTree = "<group>"; };
+		2A1B2C3D4E5F678C /* PDFGenerator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PDFGenerator.swift; sourceTree = "<group>"; };
+		2A1B2C3D4E5F678D /* ThemeManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThemeManager.swift; sourceTree = "<group>"; };
+		2A1B2C3D4E5F678E /* Color+Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Color+Theme.swift"; sourceTree = "<group>"; };
+		2A1B2C3D4E5F678F /* Date+Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Date+Extensions.swift"; sourceTree = "<group>"; };
+		2A1B2C3D4E5F6790 /* View+Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "View+Extensions.swift"; sourceTree = "<group>"; };
+		2A1B2C3D4E5F6791 /* ToastManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToastManager.swift; sourceTree = "<group>"; };
+		2A1B2C3D4E5F6792 /* NotificationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationService.swift; sourceTree = "<group>"; };
+		2A1B2C3D4E5F6793 /* DataExporter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataExporter.swift; sourceTree = "<group>"; };
+		2A1B2C3D4E5F6794 /* PatientInfo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PatientInfo.swift; sourceTree = "<group>"; };
+		2A1B2C3D4E5F6795 /* Symptom+Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Symptom+Extensions.swift"; sourceTree = "<group>"; };
+		2A1B2C3D4E5F6796 /* CycleViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CycleViewModel.swift; sourceTree = "<group>"; };
+		2A1B2C3D4E5F6797 /* CycleCalculator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CycleCalculator.swift; sourceTree = "<group>"; };
+		2A1B2C3D4E5F6798 /* CyclePrediction.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CyclePrediction.swift; sourceTree = "<group>"; };
+		2A1B2C3D4E5F6799 /* SymptomViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SymptomViewModel.swift; sourceTree = "<group>"; };
+		2A1B2C3D4E5F679A /* LHTestViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LHTestViewModel.swift; sourceTree = "<group>"; };
+		2A1B2C3D4E5F679B /* AnalyticsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnalyticsViewModel.swift; sourceTree = "<group>"; };
+		2A1B2C3D4E5F679C /* CycleView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CycleView.swift; sourceTree = "<group>"; };
+		2A1B2C3D4E5F679D /* SymptomView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SymptomView.swift; sourceTree = "<group>"; };
+		2A1B2C3D4E5F679E /* LHTestView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LHTestView.swift; sourceTree = "<group>"; };
+		2A1B2C3D4E5F679F /* ReportsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReportsView.swift; sourceTree = "<group>"; };
+		2A1B2C3D4E5F67A0 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		2A1B2C3D4E5F67A0A /* ContactSupportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContactSupportView.swift; sourceTree = "<group>"; };
+		2A1B2C3D4E5F67A0B /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		2A1B2C3D4E5F67A1 /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		2A1B2C3D4E5F67A2 /* SharedComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedComponents.swift; sourceTree = "<group>"; };
+		2A1B2C3D4E5F67A3 /* CalendarGridView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarGridView.swift; sourceTree = "<group>"; };
+		2A1B2C3D4E5F67A4 /* CycleEntryCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CycleEntryCard.swift; sourceTree = "<group>"; };
+		2A1B2C3D4E5F67A5 /* LogPeriodSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LogPeriodSheet.swift; sourceTree = "<group>"; };
+		2A1B2C3D4E5F67A6 /* PredictionBanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PredictionBanner.swift; sourceTree = "<group>"; };
+		2A1B2C3D4E5F67A7 /* QuickLogFAB.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickLogFAB.swift; sourceTree = "<group>"; };
+		2A1B2C3D4E5F67A8 /* CyclePhaseInfoCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CyclePhaseInfoCard.swift; sourceTree = "<group>"; };
+		2A1B2C3D4E5F67A9 /* SymptomGrid.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SymptomGrid.swift; sourceTree = "<group>"; };
+		2A1B2C3D4E5F67AA /* SymptomEntryCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SymptomEntryCard.swift; sourceTree = "<group>"; };
+		2A1B2C3D4E5F67AB /* LHTestCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LHTestCard.swift; sourceTree = "<group>"; };
+		2A1B2C3D4E5F67AC /* LogLHTestSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LogLHTestSheet.swift; sourceTree = "<group>"; };
+		2A1B2C3D4E5F67AD /* PhotoPickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoPickerView.swift; sourceTree = "<group>"; };
+		2A1B2C3D4E5F67AE /* ReportSummaryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReportSummaryView.swift; sourceTree = "<group>"; };
+		2A1B2C3D4E5F67AF /* ChartContainer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChartContainer.swift; sourceTree = "<group>"; };
+		2A1B2C3D4E5F67B0 /* CycleLengthChart.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CycleLengthChart.swift; sourceTree = "<group>"; };
+		2A1B2C3D4E5F67B1 /* SymptomFrequencyChart.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SymptomFrequencyChart.swift; sourceTree = "<group>"; };
+		2A1B2C3D4E5F67B2 /* LHTestTrendChart.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LHTestTrendChart.swift; sourceTree = "<group>"; };
+		2A1B2C3D4E5F67B3 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		2A1B2C3D4E5F67B4 /* ToastOverlayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToastOverlayView.swift; sourceTree = "<group>"; };
+		3A1B2C3D4E5F6789 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		3A1B2C3D4E5F678A /* PCOS_Cycle.xcdatamodeld */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = PCOS_Cycle.xcdatamodeld; sourceTree = "<group>"; };
+		4A1B2C3D4E5F6789 /* App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "App.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		5A1B2C3D4E5F6789 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		6A1B2C3D4E5F6789 = {
+			isa = PBXGroup;
+			children = (
+				6A1B2C3D4E5F678A /* PCOS Cycle */,
+				6A1B2C3D4E5F678B /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		6A1B2C3D4E5F678A /* PCOS Cycle */ = {
+			isa = PBXGroup;
+			children = (
+				2A1B2C3D4E5F6789 /* PCOS_CycleApp.swift */,
+				2A1B2C3D4E5F678A /* LaunchScreenView.swift */,
+				2A1B2C3D4E5F67A0B /* Info.plist */,
+				6A1B2C3D4E5F678D /* Core */,
+				6A1B2C3D4E5F678E /* Models */,
+				6A1B2C3D4E5F678F /* ViewModels */,
+				6A1B2C3D4E5F6790 /* Views */,
+				3A1B2C3D4E5F6789 /* Assets.xcassets */,
+			);
+			path = "PCOS Cycle";
+			sourceTree = "<group>";
+		};
+		6A1B2C3D4E5F678B /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				4A1B2C3D4E5F6789 /* App.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		6A1B2C3D4E5F678D /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				6A1B2C3D4E5F6791 /* Extensions */,
+				6A1B2C3D4E5F6792 /* Persistence */,
+				6A1B2C3D4E5F6793 /* Services */,
+				6A1B2C3D4E5F6794 /* Theming */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		6A1B2C3D4E5F6791 /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				2A1B2C3D4E5F678E /* Color+Theme.swift */,
+				2A1B2C3D4E5F678F /* Date+Extensions.swift */,
+				2A1B2C3D4E5F6790 /* View+Extensions.swift */,
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		6A1B2C3D4E5F6792 /* Persistence */ = {
+			isa = PBXGroup;
+			children = (
+				2A1B2C3D4E5F678B /* PersistenceController.swift */,
+				2A1B2C3D4E5F678C /* PDFGenerator.swift */,
+				3A1B2C3D4E5F678A /* PCOS_Cycle.xcdatamodeld */,
+			);
+			path = Persistence;
+			sourceTree = "<group>";
+		};
+		6A1B2C3D4E5F6793 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				2A1B2C3D4E5F6791 /* ToastManager.swift */,
+				2A1B2C3D4E5F6792 /* NotificationService.swift */,
+				2A1B2C3D4E5F6793 /* DataExporter.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		6A1B2C3D4E5F6794 /* Theming */ = {
+			isa = PBXGroup;
+			children = (
+				2A1B2C3D4E5F678D /* ThemeManager.swift */,
+			);
+			path = Theming;
+			sourceTree = "<group>";
+		};
+		6A1B2C3D4E5F678E /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				2A1B2C3D4E5F6794 /* PatientInfo.swift */,
+				2A1B2C3D4E5F6795 /* Symptom+Extensions.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		6A1B2C3D4E5F678F /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				6A1B2C3D4E5F6795 /* Cycle */,
+				6A1B2C3D4E5F6796 /* Symptoms */,
+				6A1B2C3D4E5F6797 /* LHTest */,
+				6A1B2C3D4E5F6798 /* Reports */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		6A1B2C3D4E5F6795 /* Cycle */ = {
+			isa = PBXGroup;
+			children = (
+				2A1B2C3D4E5F6796 /* CycleViewModel.swift */,
+				2A1B2C3D4E5F6797 /* CycleCalculator.swift */,
+				2A1B2C3D4E5F6798 /* CyclePrediction.swift */,
+			);
+			path = Cycle;
+			sourceTree = "<group>";
+		};
+		6A1B2C3D4E5F6796 /* Symptoms */ = {
+			isa = PBXGroup;
+			children = (
+				2A1B2C3D4E5F6799 /* SymptomViewModel.swift */,
+			);
+			path = Symptoms;
+			sourceTree = "<group>";
+		};
+		6A1B2C3D4E5F6797 /* LHTest */ = {
+			isa = PBXGroup;
+			children = (
+				2A1B2C3D4E5F679A /* LHTestViewModel.swift */,
+			);
+			path = LHTest;
+			sourceTree = "<group>";
+		};
+		6A1B2C3D4E5F6798 /* Reports */ = {
+			isa = PBXGroup;
+			children = (
+				2A1B2C3D4E5F679B /* AnalyticsViewModel.swift */,
+			);
+			path = Reports;
+			sourceTree = "<group>";
+		};
+		6A1B2C3D4E5F6790 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				6A1B2C3D4E5F6799 /* Cycle */,
+				6A1B2C3D4E5F679A /* Symptoms */,
+				6A1B2C3D4E5F679B /* LHTest */,
+				6A1B2C3D4E5F679C /* Reports */,
+				6A1B2C3D4E5F679D /* Settings */,
+				6A1B2C3D4E5F679E /* Shared */,
+				6A1B2C3D4E5F679F /* Onboarding */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		6A1B2C3D4E5F6799 /* Cycle */ = {
+			isa = PBXGroup;
+			children = (
+				2A1B2C3D4E5F679C /* CycleView.swift */,
+				6A1B2C3D4E5F67A0 /* Components */,
+			);
+			path = Cycle;
+			sourceTree = "<group>";
+		};
+		6A1B2C3D4E5F67A0 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				2A1B2C3D4E5F67A3 /* CalendarGridView.swift */,
+				2A1B2C3D4E5F67A4 /* CycleEntryCard.swift */,
+				2A1B2C3D4E5F67A5 /* LogPeriodSheet.swift */,
+				2A1B2C3D4E5F67A6 /* PredictionBanner.swift */,
+				2A1B2C3D4E5F67A7 /* QuickLogFAB.swift */,
+				2A1B2C3D4E5F67A8 /* CyclePhaseInfoCard.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		6A1B2C3D4E5F679A /* Symptoms */ = {
+			isa = PBXGroup;
+			children = (
+				2A1B2C3D4E5F679D /* SymptomView.swift */,
+				6A1B2C3D4E5F67A1 /* Components */,
+			);
+			path = Symptoms;
+			sourceTree = "<group>";
+		};
+		6A1B2C3D4E5F67A1 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				2A1B2C3D4E5F67A9 /* SymptomGrid.swift */,
+				2A1B2C3D4E5F67AA /* SymptomEntryCard.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		6A1B2C3D4E5F679B /* LHTest */ = {
+			isa = PBXGroup;
+			children = (
+				2A1B2C3D4E5F679E /* LHTestView.swift */,
+				6A1B2C3D4E5F67A2 /* Components */,
+			);
+			path = LHTest;
+			sourceTree = "<group>";
+		};
+		6A1B2C3D4E5F67A2 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				2A1B2C3D4E5F67AB /* LHTestCard.swift */,
+				2A1B2C3D4E5F67AC /* LogLHTestSheet.swift */,
+				2A1B2C3D4E5F67AD /* PhotoPickerView.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		6A1B2C3D4E5F679C /* Reports */ = {
+			isa = PBXGroup;
+			children = (
+				2A1B2C3D4E5F679F /* ReportsView.swift */,
+				6A1B2C3D4E5F67A3 /* Components */,
+			);
+			path = Reports;
+			sourceTree = "<group>";
+		};
+		6A1B2C3D4E5F67A3 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				2A1B2C3D4E5F67AE /* ReportSummaryView.swift */,
+				6A1B2C3D4E5F67A4 /* Charts */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		6A1B2C3D4E5F67A4 /* Charts */ = {
+			isa = PBXGroup;
+			children = (
+				2A1B2C3D4E5F67AF /* ChartContainer.swift */,
+				2A1B2C3D4E5F67B0 /* CycleLengthChart.swift */,
+				2A1B2C3D4E5F67B1 /* SymptomFrequencyChart.swift */,
+				2A1B2C3D4E5F67B2 /* LHTestTrendChart.swift */,
+			);
+			path = Charts;
+			sourceTree = "<group>";
+		};
+		6A1B2C3D4E5F679D /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				2A1B2C3D4E5F67A0 /* SettingsView.swift */,
+				2A1B2C3D4E5F67A0A /* ContactSupportView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		6A1B2C3D4E5F679E /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				2A1B2C3D4E5F67A1 /* MainTabView.swift */,
+				2A1B2C3D4E5F67A2 /* SharedComponents.swift */,
+				6A1B2C3D4E5F67A5 /* Components */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		6A1B2C3D4E5F67A5 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				2A1B2C3D4E5F67B4 /* ToastOverlayView.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		6A1B2C3D4E5F679F /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				2A1B2C3D4E5F67B3 /* OnboardingView.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		7A1B2C3D4E5F6789 /* PCOS Cycle */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8A1B2C3D4E5F6789 /* Build configuration list for PBXNativeTarget "PCOS Cycle" */;
+			buildPhases = (
+				9A1B2C3D4E5F6789 /* Sources */,
+				5A1B2C3D4E5F6789 /* Frameworks */,
+				9A1B2C3D4E5F678A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "PCOS Cycle";
+			productName = "PCOS Cycle";
+			productReference = 4A1B2C3D4E5F6789 /* App.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AA1B2C3D4E5F6789 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1510;
+				LastUpgradeCheck = 1510;
+				TargetAttributes = {
+					7A1B2C3D4E5F6789 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = 8A1B2C3D4E5F678A /* Build configuration list for PBXProject "PCOS_Cycle" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 6A1B2C3D4E5F6789;
+			productRefGroup = 6A1B2C3D4E5F678B /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				7A1B2C3D4E5F6789 /* PCOS Cycle */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		9A1B2C3D4E5F678A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1A1B2C3D4E5F67B5 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		9A1B2C3D4E5F6789 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1A1B2C3D4E5F6789 /* PCOS_CycleApp.swift in Sources */,
+				1A1B2C3D4E5F678A /* LaunchScreenView.swift in Sources */,
+				1A1B2C3D4E5F678B /* PersistenceController.swift in Sources */,
+				1A1B2C3D4E5F678C /* PDFGenerator.swift in Sources */,
+				1A1B2C3D4E5F678D /* ThemeManager.swift in Sources */,
+				1A1B2C3D4E5F678E /* Color+Theme.swift in Sources */,
+				1A1B2C3D4E5F678F /* Date+Extensions.swift in Sources */,
+				1A1B2C3D4E5F6790 /* View+Extensions.swift in Sources */,
+				1A1B2C3D4E5F6791 /* ToastManager.swift in Sources */,
+				1A1B2C3D4E5F6792 /* NotificationService.swift in Sources */,
+				1A1B2C3D4E5F6793 /* DataExporter.swift in Sources */,
+				1A1B2C3D4E5F6794 /* PatientInfo.swift in Sources */,
+				1A1B2C3D4E5F6795 /* Symptom+Extensions.swift in Sources */,
+				1A1B2C3D4E5F6796 /* CycleViewModel.swift in Sources */,
+				1A1B2C3D4E5F6797 /* CycleCalculator.swift in Sources */,
+				1A1B2C3D4E5F6798 /* CyclePrediction.swift in Sources */,
+				1A1B2C3D4E5F6799 /* SymptomViewModel.swift in Sources */,
+				1A1B2C3D4E5F679A /* LHTestViewModel.swift in Sources */,
+				1A1B2C3D4E5F679B /* AnalyticsViewModel.swift in Sources */,
+				1A1B2C3D4E5F679C /* CycleView.swift in Sources */,
+				1A1B2C3D4E5F679D /* SymptomView.swift in Sources */,
+				1A1B2C3D4E5F679E /* LHTestView.swift in Sources */,
+				1A1B2C3D4E5F679F /* ReportsView.swift in Sources */,
+				1A1B2C3D4E5F67A0 /* SettingsView.swift in Sources */,
+				1A1B2C3D4E5F67A0A /* ContactSupportView.swift in Sources */,
+				1A1B2C3D4E5F67A1 /* MainTabView.swift in Sources */,
+				1A1B2C3D4E5F67A2 /* SharedComponents.swift in Sources */,
+				1A1B2C3D4E5F67A3 /* CalendarGridView.swift in Sources */,
+				1A1B2C3D4E5F67A4 /* CycleEntryCard.swift in Sources */,
+				1A1B2C3D4E5F67A5 /* LogPeriodSheet.swift in Sources */,
+				1A1B2C3D4E5F67A6 /* PredictionBanner.swift in Sources */,
+				1A1B2C3D4E5F67A7 /* QuickLogFAB.swift in Sources */,
+				1A1B2C3D4E5F67A8 /* CyclePhaseInfoCard.swift in Sources */,
+				1A1B2C3D4E5F67A9 /* SymptomGrid.swift in Sources */,
+				1A1B2C3D4E5F67AA /* SymptomEntryCard.swift in Sources */,
+				1A1B2C3D4E5F67AB /* LHTestCard.swift in Sources */,
+				1A1B2C3D4E5F67AC /* LogLHTestSheet.swift in Sources */,
+				1A1B2C3D4E5F67AD /* PhotoPickerView.swift in Sources */,
+				1A1B2C3D4E5F67AE /* ReportSummaryView.swift in Sources */,
+				1A1B2C3D4E5F67AF /* ChartContainer.swift in Sources */,
+				1A1B2C3D4E5F67B0 /* CycleLengthChart.swift in Sources */,
+				1A1B2C3D4E5F67B1 /* SymptomFrequencyChart.swift in Sources */,
+				1A1B2C3D4E5F67B2 /* LHTestTrendChart.swift in Sources */,
+				1A1B2C3D4E5F67B3 /* OnboardingView.swift in Sources */,
+				1A1B2C3D4E5F67B4 /* ToastOverlayView.swift in Sources */,
+				1A1B2C3D4E5F67B6 /* PCOS_Cycle.xcdatamodeld in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		BA1B2C3D4E5F6789 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		BA1B2C3D4E5F678A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		CA1B2C3D4E5F6789 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "This app needs access to your photo library to save LH test images.";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.pcos.cycle";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		CA1B2C3D4E5F678A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "This app needs access to your photo library to save LH test images.";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.pcos.cycle";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		8A1B2C3D4E5F6789 /* Build configuration list for PBXNativeTarget "PCOS Cycle" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CA1B2C3D4E5F6789 /* Debug */,
+				CA1B2C3D4E5F678A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		8A1B2C3D4E5F678A /* Build configuration list for PBXProject "PCOS_Cycle" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BA1B2C3D4E5F6789 /* Debug */,
+				BA1B2C3D4E5F678A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = AA1B2C3D4E5F6789 /* Project object */;
+}
